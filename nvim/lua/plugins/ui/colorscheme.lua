@@ -32,8 +32,17 @@ return {
 	{
 		"rose-pine/neovim",
 		name = "rose-pine",
-		config = function()
-			vim.cmd("colorscheme rose-pine-dawn")
-		end,
+		-- config = function()
+		-- 	vim.cmd("colorscheme rose-pine-dawn")
+		-- end,
 	},
+  {
+    "tinted-theming/tinted-nvim",
+    priority = 1000,
+    lazy = false,
+    opts = {
+      default_scheme = "base24-github-light",
+      compile = true,
+    },
+  },
 }

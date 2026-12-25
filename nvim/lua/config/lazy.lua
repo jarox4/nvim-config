@@ -16,7 +16,10 @@ vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup({
   spec = {
-    { import = "plugins" },
+    { import = "plugins"},
+    { import = "plugins.ui"},
+    { import = "plugins.formatting"},
+    { import = "plugins.qol"},
   },
   install = { colorscheme = { "habamax" } },
   checker = { enabled = true, notify = false },
